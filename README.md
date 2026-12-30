@@ -22,6 +22,9 @@
 
 ## 📥 下載
 
+### 遊戲主程式
+👉 [下載吞食天地2 HD-2D EX3.15](https://github.com/456456456dfgdg/TunShiTianDi-EX315-Trad-Trainer/releases/download/V3.15main/2.HD-2D.EX3.15.zip)
+
 ### 修改器（網頁版＋電腦版）
 👉 修改器網站：https://muse.ai/s/tun-shi-tian-di-ex3-15-xiu-gai-qi-vxp7expcxpxbxqxmxz/_NGwfvZPZZKV8hpaZTMGBnLfBPxroPMXQ5jSXArnCB0
 
