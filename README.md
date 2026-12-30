@@ -20,6 +20,16 @@
 8. 不同武器種類附帶不同特性
 9. 新增敵我武將圖鑑，遊戲內可看，新劇情……等
 
+## 📸 遊戲截圖
+
+![遊戲截圖1](images/screenshot1.svg)
+
+![遊戲截圖2](images/screenshot2.svg)
+
+![遊戲截圖3](images/screenshot3.svg)
+
+![遊戲截圖4](images/screenshot4.svg)
+
 ## 📥 下載
 
 ### 遊戲主程式
