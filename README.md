@@ -36,9 +36,14 @@
 👉 [下載吞食天地2 HD-2D EX3.15](https://github.com/456456456dfgdg/TunShiTianDi-EX315-Trad-Trainer/releases/download/V3.15main/2.HD-2D.EX3.15.zip)
 
 ### 修改器（網頁版＋電腦版）
-👉 修改器網站：https://muse.ai/s/tun-shi-tian-di-ex3-15-xiu-gai-qi-vxp7expcxpxbxqxmxz/_NGwfvZPZZKV8hpaZTMGBnLfBPxroPMXQ5jSXArnCB0
 
-- 電腦版下載在網站上方，網頁版修改在下方
+| 遊戲 | 目前版本 | 修改器網站 |
+| --- | --- | --- |
+| 《吞食天地》HD-2D（一代） | V3.4 | 👉 https://reurl.cc/69EEgr |
+| 《吞食天地2諸葛孔明傳》HD-2D（二代） | V5.1 | 👉 https://reurl.cc/roQnQk |
+| 《吞食天地2完全版》EX3.15 | V2.0 | 👉 https://reurl.cc/GQxAdA |
+
+- 電腦版下載在各修改器網站上方，網頁版修改在下方
 - 功能預設全部不勾選，需要哪個再勾哪個
 - ⚠️ 修改前請先備份 pck 與存檔，修改可能造成存檔無法讀取或閃退
 
